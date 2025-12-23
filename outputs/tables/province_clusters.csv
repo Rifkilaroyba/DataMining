@@ -1,0 +1,36 @@
+province_name,confirmed,deceased,released,population,population_kmsquare,cluster
+ Aceh,4,0,0,4906835,86,0
+ Bali,9,2,0,4104900,738,0
+ Banten,84,4,1,11704877,1298,2
+ Bengkulu,0,0,0,1844800,93,0
+ DI Yogyakarta,22,2,1,3553100,1134,2
+ DKI Jakarta,598,51,31,10012271,1353,1
+ Gorontalo,0,0,0,1115633,93,0
+ Jambi,1,0,0,3344400,63,0
+ Jawa Barat,98,14,5,46029668,1306,2
+ Jawa Tengah,43,6,0,33522663,986,2
+ Jawa Timur,66,4,8,38610202,806,2
+ Kalimantan Barat,4,0,0,4716093,41,0
+ Kalimantan Selatan,1,0,0,3922790,107,0
+ Kalimantan Tengah,6,0,0,2439858,16,0
+ Kalimantan Timur,11,0,0,3351432,17,0
+ Kalimantan Utara,0,0,0,618384,9,0
+ Kepulauan Bangka Belitung,0,0,0,1343900,82,0
+ Kepulauan Riau,5,1,0,1917415,237,0
+ Lampung,4,0,0,8026191,227,0
+ Maluku,1,0,0,1657409,34,0
+ Maluku Utara,1,0,0,1138667,27,0
+ Nusa Tenggara Barat,2,0,0,4773795,239,0
+ Nusa Tenggara Timur,0,0,0,5036897,106,0
+ Papua,7,0,0,3091047,10,0
+ Papua Barat,0,0,0,849809,2,0
+ Riau,1,0,0,6188442,66,0
+ Sulawesi Barat,0,0,0,1258090,75,0
+ Sulawesi Selatan,29,1,0,8432163,183,0
+ Sulawesi Tengah,1,0,0,2831283,42,0
+ Sulawesi Tenggara,3,0,0,2448081,67,0
+ Sulawesi Utara,2,0,0,2386604,171,0
+ Sumatra Barat,5,0,0,5131900,121,0
+ Sumatra Selatan,1,0,0,7941500,93,0
+ Sumatra Utara,8,1,0,13766851,189,0
+Unknown,20,1,0,0,0,0
